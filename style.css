@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+    
+    :root {
+      --tw-color-lime: #84cc16;
+    }
+    
+    .tailwind-config {
+      font-family: 'Inter', system_ui, sans-serif;
+    }
+    
+    .logo-font {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .hero-bg {
+      background: linear-gradient(135deg, #0a0a0a 0%, #111111 100%);
+    }
+
+    .section-header {
+      position: relative;
+    }
+    
+    .section-header::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 128px;
+      height: 3px;
+      background: linear-gradient(to right, #84cc16, #22c55e);
+      border-radius: 9999px;
+    }
+
+    .service-card, .project {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 25px 50px -12px rgb(132 204 22);
+      border-color: #84cc16;
+    }
+    .project:hover{
+        transform: translateY(-6px);
+        box-shadow: 0 20px 40px -12px rgb(132 204 22);
+        border-color: #84cc16;
+    }
+
+    .blob {
+      animation: float 6s ease-in-out infinite;
+    }
